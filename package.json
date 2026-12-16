@@ -1,0 +1,24 @@
+{
+  "name": "vendor-neutral-prompt-context-vault",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open Git + MCP vault storing prompts, style guides, and project memory portably across any AI coding agent.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}

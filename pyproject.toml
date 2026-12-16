@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vendor-neutral-prompt-context-vault"
+version = "0.1.0"
+description = "Open Git + MCP vault storing prompts, style guides, and project memory portably across any AI coding agent."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+context-vault = "context_vault.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["context_vault*"]

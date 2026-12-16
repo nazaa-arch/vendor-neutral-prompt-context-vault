@@ -1,0 +1,6 @@
+{
+  "schema_version": "1.0",
+  "name": "starter-context-vault",
+  "description": "Portable Git + MCP context vault storing prompts, style guides, and project memory.",
+  "created_at": "2026-12-17T00:00:00Z"
+}

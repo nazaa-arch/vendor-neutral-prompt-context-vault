@@ -1,5 +1,7 @@
 # Vendor-Neutral Prompt & Context Vault (`Git + MCP`)
 
+[![CI](https://github.com/nazaa-arch/vendor-neutral-prompt-context-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/nazaa-arch/vendor-neutral-prompt-context-vault/actions/workflows/ci.yml) ![Update](https://img.shields.io/badge/label-update%20%7C%202026--12--19-2ea44f) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 An open, Git-backed **Prompt, Style-Guide, and Project Memory Vault** exposed over the **Model Context Protocol (MCP)** and portable format exporters (`AGENTS.md`, `CLAUDE.md`, `.cursorrules`, `.github/copilot-instructions.md`, `.windsurfrules`, and JSON bundles).
 
 Built to solve context fragmentation across AI coding agents: keep one human-readable, Git-versioned Markdown vault as your single source of truth, and let any coding agent consume it live via MCP or generated instruction files.

@@ -1,6 +1,6 @@
 {
   "name": "vendor-neutral-prompt-context-vault",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Open Git + MCP vault storing prompts, style guides, and project memory portably across any AI coding agent.",
   "scripts": {
